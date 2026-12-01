@@ -25,6 +25,8 @@
       links:
         - label: pdf
           url: /files/school_access.pdf
+        - label: CEP version
+          url: https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12725
 - group: Work in progress
   papers:
     - title: "Waiting lists and prices: public housing allocation and private market spillovers"
